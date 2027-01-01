@@ -91,6 +91,7 @@ def main():
         'source.tar.gz contains the committed application, pinned dependency '
         'revisions, build instructions and reproducible smoke tests.\n')
     shutil.copyfile(ROOT / 'VALIDATION.md', destination / 'VALIDATION.md')
+    shutil.copyfile(ROOT / 'LICENSE', destination / 'LICENSE')
     output('git', 'archive', '--format=tar.gz', '--prefix=sftp-wasi/',
            '--output=' + str(destination / 'source.tar.gz'), 'HEAD')
     info = {

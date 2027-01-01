@@ -81,7 +81,7 @@ jobs:
       - name: Prepare release assets
         run: |
           mkdir -p dist/release-assets
-          cp dist/sftp-wasi/sftp-wasi.wasm dist/sftp-wasi.tar.gz dist/release-assets/
+          cp dist/sftp-wasi/sftp-wasi.wasm dist/sftp-wasi.tar.gz dist/sftp-wasi/LICENSE dist/release-assets/
           cd dist/release-assets
           sha256sum sftp-wasi.wasm > sftp-wasi.wasm.sha256
           sha256sum sftp-wasi.tar.gz > sftp-wasi.tar.gz.sha256
@@ -125,3 +125,4 @@ jobs:
             release-assets/sftp-wasi.wasm.sha256
             release-assets/sftp-wasi.tar.gz
             release-assets/sftp-wasi.tar.gz.sha256
+            release-assets/LICENSE

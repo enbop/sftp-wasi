@@ -164,3 +164,11 @@ add it to the official recipe catalog.
 - Synchronous file I/O and eager directory listing; performance and security
   hardening remain future work. Current runtime validation uses Linux clients.
 - No WASIp3 or russh-sftp 3.x support is claimed.
+
+## License
+
+Licensed under the [Apache License 2.0](LICENSE). The SSH session handling
+is adapted from the [russh-sftp server example](https://github.com/AspectUnk/russh-sftp/blob/c2590f9a41cf99c2fb3c672e045a9837a8adcb35/examples/server.rs),
+which is also Apache-2.0. The adaptation adds password authentication,
+persistent host keys and filesystem-backed SFTP operations. Dependencies
+retain their respective licenses.

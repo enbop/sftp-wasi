@@ -1,3 +1,8 @@
+// SPDX-License-Identifier: Apache-2.0
+// SSH session handling adapted from the russh-sftp server example at
+// https://github.com/AspectUnk/russh-sftp/blob/c2590f9a41cf99c2fb3c672e045a9837a8adcb35/examples/server.rs
+// Modified for password authentication, persistent keys and filesystem access.
+
 use std::{
     collections::HashMap,
     fs,
